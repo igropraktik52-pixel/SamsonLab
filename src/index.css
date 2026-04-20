@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0F0F0F;
+  --color-gold: #D4AF37;
+  --color-neon: #00FF41;
+  --color-card: #1A1A1A;
+  --color-card-hover: #222222;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-gray-300 font-sans antialiased bg-background;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-white;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
